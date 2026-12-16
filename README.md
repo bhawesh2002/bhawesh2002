@@ -6,7 +6,7 @@ Hi, I'm Bhavesh 👋
 <img src="https://komarev.com/ghpvc/?username=bhawesh2002&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-🔭 Currently working on (Cenlo)[https://cenlo.app] and (Vahak)[https://vahak.tech].
+🔭 Currently working on [Cenlo](https://cenlo.app) and [Vahak](https://vahak.tech).
 
 🌱 Currently learning Machine Learning Engineering.
 
