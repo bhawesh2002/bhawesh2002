@@ -17,20 +17,20 @@ Hi, I'm Bhavesh 👋
 🌐 Connect with me
 
 <p align="left">
-<a href="https://dev.to/bhawesh2002">
-<img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to"/>
-</a>
-<a href="https://x.com/BhaveshMankar02">
+<a href="https://x.com/BhaveshMankar07">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
-<a href="https://instagram.com/bhawesh712002">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<a href="https://medium.com/@bhaveshmankar2002">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
 </a>
 <a href="https://www.linkedin.com/in/bhavesh-mankar-73530a233">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://medium.com/@bhaveshmankar2002">
-<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+<a href="https://dev.to/bhawesh2002">
+<img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to"/>
+</a>
+<a href="https://instagram.com/bhawesh712002">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 </p>
 
