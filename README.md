@@ -1,32 +1,76 @@
-<h3 align="center">Hi, I am Bhavesh. A Software Engineer and Systems Architect.</h3>
+Hi, I'm Bhavesh 👋
 
+<h3 align="center">Software Engineer | Systems Architect | Machine Learning Enthusiast</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bhawesh2002&label=Profile%20views&color=0e75b6&style=flat" alt="bhawesh2002" /> </p>
-
-
-- 🔭 I’m currently working on [Cenlo](https://cenlo.app) and [Vahak](https://vahak.tech).
-
-- 🌱 I’m currently learning **Machine Learning Engineering**
-
-- 📫 How to reach me **bhaweshmankar2002@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/bhawesh2002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="bhawesh2002" height="30" width="40" /></a>
-<a href="https://x.com/BhaveshMankar02" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="BhaveshMankar02" height="30" width="40" /></a>
-<a href="https://instagram.com/bhawesh712002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="bhavesh.0702" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/bhavesh-mankar-73530a233" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1200px-LinkedIn_icon.svg.png" alt="bhavesh-mankar-73530a233" height="45" width="40" /></a>  
-<a href="https://medium.com/@bhaweshmankar2002" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Medium_logo_Monogram.svg/2048px-Medium_logo_Monogram.svg.png" alt="bhaweshmankar2002" height="50" width="50" /></a>
-
+<img src="https://komarev.com/ghpvc/?username=bhawesh2002&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/c/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a /p>
+🔭 Currently working on Cenlo and Vahak.
 
-### Recent Medium Blog
-<a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@bhaweshmankar2002/0"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@bhaweshmankar2002/0" alt="Recent Article 0"> 
+🌱 Currently learning Machine Learning Engineering.
 
-Check out other Medium blogs: [@bhaweshmankar2002](https://medium.com/@bhaweshmankar2002) 
+💬 Interested in Software Engineering, System Design, and Machine Learning.
 
-### GitHub Streak Status
-[![GitHub Streak](https://my-github-readme-streak-stats-ivory.vercel.app?user=bhawesh2002&theme=dark&hide_border=true&background=45%2C0BEB65A4%2C25BFFFD1&dates=12EBD1)](https://git.io/streak-stats)
+📫 Reach me at bhaweshmankar2002@gmail.com.
+
+🌐 Connect with me
+
+<p align="left">
+<a href="https://dev.to/bhawesh2002">
+<img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to"/>
+</a>
+<a href="https://x.com/BhaveshMankar02">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+</a>
+<a href="https://instagram.com/bhawesh712002">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://www.linkedin.com/in/bhavesh-mankar-73530a233">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://medium.com/@bhaveshmankar2002">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+</a>
+</p>
+
+💻 Languages and Tools
+
+<p align="left">
+<a href="https://www.cprogramming.com/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40"/>
+</a>
+<a href="https://isocpp.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+</a>
+<a href="https://dart.dev/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="40" height="40"/>
+</a>
+<a href="https://flutter.dev/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/>
+</a>
+<a href="https://www.linux.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+</a>
+<a href="https://www.python.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+</a>
+</p>
+
+✍️ Recent Medium Blog
+
+<p align="left">
+<a href="https://medium.com/@bhaveshmankar2002" target="_blank">
+<img src="https://github-readme-medium-recent-article.vercel.app/medium/@bhaveshmankar2002/0" alt="Recent Medium Article"/>
+</a>
+</p>
+
+Check out my other articles: Medium – @bhaveshmankar2002
+
+🔥 GitHub Streak
+
+<p align="left">
+<a href="https://git.io/streak-stats">
+<img src="https://my-github-readme-streak-stats-ivory.vercel.app?user=bhawesh2002&theme=dark&hide_border=true&background=45%2C0BEB65A4%2C25BFFFD1&dates=12EBD1" alt="Bhavesh's GitHub Streak"/>
+</a>
+</p>
